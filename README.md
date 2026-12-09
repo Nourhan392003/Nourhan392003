@@ -12,7 +12,7 @@ Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML/CSS, GSAP, Framer Mot
 
 - **[Bon Abdo Basha](https://nourhan392003.github.io/abdo-basha-website/)**: Arabic RTL menu site for a coffee shop. Searchable 137-item menu, a cart, and checkout that sends the order as one WhatsApp message. Plain HTML, CSS and JavaScript. ([code](https://github.com/Nourhan392003/abdo-basha-website))
   <br><img src="https://github.com/user-attachments/assets/ef087d10-d55e-484e-b630-bd8bd8ce83ef" alt="Bon Abdo Basha home page" width="600">
-- **[Social Culture](https://social-culture-portfolio.vercel.app/)**: Arabic-first marketing site with services, case studies and packages, a contact form that saves and emails enquiries, and an admin login to edit the content. Next.js, TypeScript, Tailwind, Supabase. ([code](https://github.com/Nourhan392003/social-culture-portfolio))
+- **[Social Culture](https://github.com/Nourhan392003/social-culture-portfolio)**: Arabic-first marketing site with services, case studies and packages, a contact form that saves and emails enquiries, and an admin login to edit the content. Next.js, TypeScript, Tailwind, Supabase. ([code](https://github.com/Nourhan392003/social-culture-portfolio))
 - **[My portfolio](https://nourhan-portfolio-two.vercel.app/)**: Plain HTML, CSS and JavaScript with GSAP, a contact form, and a small Supabase-backed admin for the projects section. ([code](https://github.com/Nourhan392003/nourhan-portfolio))
   <br><img src="https://github.com/user-attachments/assets/1f1a6241-9eb5-4947-89e7-c06ecf7caf6d" alt="Nourhan Ashraf portfolio home page" width="600">
 
