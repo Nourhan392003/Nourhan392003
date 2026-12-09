@@ -1,4 +1,6 @@
-# Hi, I'm Nourhan Ashraf
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Nourhan+Ashraf;Frontend+Developer" alt="Nourhan Ashraf - Frontend Developer" />
+</p>
 
 Frontend developer building e-commerce storefronts and brand websites.
 
