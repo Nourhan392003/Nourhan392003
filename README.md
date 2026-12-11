@@ -12,6 +12,8 @@ Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML/CSS, GSAP, Framer Mot
 
 ## Selected projects
 
+- **[Mohamed Ramdan Visuals](https://mohamedramdanph.pages.dev)**: Arabic RTL photography portfolio for a client. Scroll-driven 3D archive with albums, editable packages, a RAW before/after comparison, and a booking form that sends the brief to WhatsApp. Static HTML, CSS and JavaScript on Cloudflare Pages, with Supabase for content and media, and an Arabic admin panel (login, optional 2FA, content history with one-click restore). ([code](https://github.com/Nourhan392003/mohamedRamdanPh))
+  <br><img src="https://mohamedramdanph.pages.dev/images/img_05.webp" alt="Mohamed Ramdan Visuals home page" width="600">
 - **[Bon Abdo Basha](https://nourhan392003.github.io/abdo-basha-website/)**: Arabic RTL menu site for a coffee shop. Searchable 137-item menu, a cart, and checkout that sends the order as one WhatsApp message. Plain HTML, CSS and JavaScript. ([code](https://github.com/Nourhan392003/abdo-basha-website))
   <br><img src="https://github.com/user-attachments/assets/ef087d10-d55e-484e-b630-bd8bd8ce83ef" alt="Bon Abdo Basha home page" width="600">
 - **[Social Culture](https://github.com/Nourhan392003/social-culture-portfolio)**: Arabic-first marketing site with services, case studies and packages, a contact form that saves and emails enquiries, and an admin login to edit the content. Next.js, TypeScript, Tailwind, Supabase. ([code](https://github.com/Nourhan392003/social-culture-portfolio))
